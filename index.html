@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Online Calculator</title>
+</head>
+<body>
+    <main class="container">
+        <div class="header">
+            <h1 class="logo">Calc</h1>
+
+            <div class="toggle-class">
+                <span class="toggle-theme">THEME</span>
+
+                <div>
+                    <span class="toggle-numbers">1</span>
+                    <span class="toggle-numbers">2</span>
+                    <span class="toggle-numbers">3</span>
+
+                    <br>
+
+                    <div class="toggle-switch">
+                        <input type="radio" name="toggle" id="theme-1" checked>
+                        <label for='theme-1' class='first-theme'></label>
+                        
+                        <input type="radio" name="toggle" id="theme-2">
+                        <label for='theme-2' class='second-theme'></label>
+                        
+                        <input type="radio" name="toggle" id="theme-3">
+                        <label for='theme-3' class='third-theme'></label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main">
+            <div class="calculator-screen">
+                <p id="Calculator-screen_number"></p>
+                <p id="Calculator-screen_result"></p>
+            </div>
+
+            <div class="calculator-screen_button">
+                <div class="calculator-items">
+                    <button data-value="7">7</button>
+                    <button data-value="8">8</button>
+                    <button data-value="9">9</button>
+                    <button class="del" data-action="del">Del</button>
+                    <button data-value="4">4</button>
+                    <button data-value="5">5</button>
+                    <button data-value="6">6</button>
+                    <button data-value="+">+</button>
+                    <button data-value="1">1</button>
+                    <button data-value="2">2</button>
+                    <button data-value="3">3</button>
+                    <button data-value="-">-</button>
+                    <button data-value=".">.</button>
+                    <button data-value="r0">0</button>
+                    <button data-value="/">/</button>
+                    <button data-value="*">x</button>
+                    <button class="reset" data-action="reset">Reset</button>
+                    <button class="result" data-action="result">=</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
